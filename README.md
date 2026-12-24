@@ -12,9 +12,11 @@ Descarga la última versión desde [Releases](https://github.com/AdrianTomasDiez
 
 > **Aviso de Windows SmartScreen:** al ser un juego indie sin certificado de firma comercial, Windows puede mostrar un aviso preventivo. Para abrirlo: *«Más información» → «Ejecutar de todas formas»*.
 
-## Capturas
-![Altar del Vuelo en Herrumbre](screenshots/demiurgo_1.png)
-![Cúpula y cristales en Prisma](screenshots/demiurgo_2.png)
+## Capturas (sin HUD)
+![Absorbiendo energía del núcleo](screenshots/demiurgo_1.jpg)
+![Altar activo y zángano](screenshots/demiurgo_2.jpg)
+![Cúpula y cristales en Prisma](screenshots/demiurgo_3.jpg)
+![El Sol y los cinco planetas](screenshots/demiurgo_4.jpg)
 
 ---
 © 2026 **AT33** · Portfolio: https://adriantomasdiez.github.io/
