@@ -8,15 +8,14 @@ Aventura cósmica de exploración, recolección y escala planetaria creada con *
 - Vuelo libre entre mundos, sin muertes ni castigos.
 
 ## Descarga
-Descarga la última versión desde [Releases](https://github.com/AdrianTomasDiez/Demiurgo/releases/latest).
+Descarga la última versión desde [Releases](https://github.com/AdrianTomasDiez/Demiurgo/releases/latest) o desde [itch.io](https://adriantomasdiez.itch.io/demiurgo).
 
 > **Aviso de Windows SmartScreen:** al ser un juego indie sin certificado de firma comercial, Windows puede mostrar un aviso preventivo. Para abrirlo: *«Más información» → «Ejecutar de todas formas»*.
 
-## Capturas (sin HUD)
-![Absorbiendo energía del núcleo](screenshots/demiurgo_1.jpg)
-![Altar activo y zángano](screenshots/demiurgo_2.jpg)
-![Cúpula y cristales en Prisma](screenshots/demiurgo_3.jpg)
-![El Sol y los cinco planetas](screenshots/demiurgo_4.jpg)
+## Renders
+![El gigante cósmico junto al Sol](screenshots/demiurgo_1.jpg)
+![Absorbiendo energía del núcleo con los zánganos](screenshots/demiurgo_2.jpg)
+![Altar de anillo y zángano en Prisma](screenshots/demiurgo_3.jpg)
 
 ---
-© 2026 **AT33** · Portfolio: https://adriantomasdiez.github.io/
+© 2026 **AT33** · Web: https://adriantomasdiez.github.io/
